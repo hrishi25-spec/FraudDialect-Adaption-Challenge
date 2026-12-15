@@ -1,0 +1,29 @@
+{
+  "platform_quality": {
+    "before": 6.0,
+    "after": 7.6,
+    "absolute_delta": 1.6,
+    "relative_improvement_pct": 26.7,
+    "grade_before": "C",
+    "grade_after": "B",
+    "percentile_before": 12.2,
+    "percentile_after": 11.8
+  },
+  "alignment": {
+    "training_before": 137,
+    "training_after": 137,
+    "matched": 137,
+    "changed_final_completions": 137,
+    "enhanced_prompt_null": 137,
+    "mean_final_response_words_before": 48.197080291970806,
+    "mean_final_response_words_after": 209.08759124087592
+  },
+  "platform_checklist": {
+    "earned": 3049,
+    "possible": 3082,
+    "perfect_records": 126
+  },
+  "heldout_model_evaluation": {
+    "status": "pending; no model performance claims in this release"
+  }
+}

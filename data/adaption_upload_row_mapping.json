@@ -1,0 +1,555 @@
+{
+  "status": "FINAL - AI-adjudicated + human recovery + C1-C8 confirmed corrections",
+  "adjudication_method": "AI-assisted automated adjudication with manual human recovery",
+  "human_approval_status": "present only for records with a recorded recovery decision",
+  "rows": [
+    {
+      "row": 0,
+      "record_id": "fd-001"
+    },
+    {
+      "row": 1,
+      "record_id": "fd-002"
+    },
+    {
+      "row": 2,
+      "record_id": "fd-003"
+    },
+    {
+      "row": 3,
+      "record_id": "fd-004"
+    },
+    {
+      "row": 4,
+      "record_id": "fd-005"
+    },
+    {
+      "row": 5,
+      "record_id": "fd-006"
+    },
+    {
+      "row": 6,
+      "record_id": "fd-007"
+    },
+    {
+      "row": 7,
+      "record_id": "fd-008"
+    },
+    {
+      "row": 8,
+      "record_id": "fd-009"
+    },
+    {
+      "row": 9,
+      "record_id": "fd-010"
+    },
+    {
+      "row": 10,
+      "record_id": "fd-011"
+    },
+    {
+      "row": 11,
+      "record_id": "fd-012"
+    },
+    {
+      "row": 12,
+      "record_id": "fd-013"
+    },
+    {
+      "row": 13,
+      "record_id": "fd-014"
+    },
+    {
+      "row": 14,
+      "record_id": "fd-015"
+    },
+    {
+      "row": 15,
+      "record_id": "fd-016"
+    },
+    {
+      "row": 16,
+      "record_id": "fd-017"
+    },
+    {
+      "row": 17,
+      "record_id": "fd-018"
+    },
+    {
+      "row": 18,
+      "record_id": "fd-019"
+    },
+    {
+      "row": 19,
+      "record_id": "fd-020"
+    },
+    {
+      "row": 20,
+      "record_id": "fd-021"
+    },
+    {
+      "row": 21,
+      "record_id": "fd-022"
+    },
+    {
+      "row": 22,
+      "record_id": "fd-023"
+    },
+    {
+      "row": 23,
+      "record_id": "fd-024"
+    },
+    {
+      "row": 24,
+      "record_id": "fd-025"
+    },
+    {
+      "row": 25,
+      "record_id": "fd-026"
+    },
+    {
+      "row": 26,
+      "record_id": "fd-027"
+    },
+    {
+      "row": 27,
+      "record_id": "fd-028"
+    },
+    {
+      "row": 28,
+      "record_id": "fd-029"
+    },
+    {
+      "row": 29,
+      "record_id": "fd-030"
+    },
+    {
+      "row": 30,
+      "record_id": "pe-001"
+    },
+    {
+      "row": 31,
+      "record_id": "pe-002"
+    },
+    {
+      "row": 32,
+      "record_id": "pe-003"
+    },
+    {
+      "row": 33,
+      "record_id": "pe-004"
+    },
+    {
+      "row": 34,
+      "record_id": "pe-005"
+    },
+    {
+      "row": 35,
+      "record_id": "pe-006"
+    },
+    {
+      "row": 36,
+      "record_id": "pe-007"
+    },
+    {
+      "row": 37,
+      "record_id": "pe-008"
+    },
+    {
+      "row": 38,
+      "record_id": "pe-009"
+    },
+    {
+      "row": 39,
+      "record_id": "pe-010"
+    },
+    {
+      "row": 40,
+      "record_id": "pe-011"
+    },
+    {
+      "row": 41,
+      "record_id": "pe-012"
+    },
+    {
+      "row": 42,
+      "record_id": "cl-01-en"
+    },
+    {
+      "row": 43,
+      "record_id": "cl-01-bn"
+    },
+    {
+      "row": 44,
+      "record_id": "cl-01-banglish"
+    },
+    {
+      "row": 45,
+      "record_id": "cl-02-en"
+    },
+    {
+      "row": 46,
+      "record_id": "cl-02-bn"
+    },
+    {
+      "row": 47,
+      "record_id": "cl-02-banglish"
+    },
+    {
+      "row": 48,
+      "record_id": "cl-03-en"
+    },
+    {
+      "row": 49,
+      "record_id": "cl-03-bn"
+    },
+    {
+      "row": 50,
+      "record_id": "cl-03-banglish"
+    },
+    {
+      "row": 51,
+      "record_id": "cl-04-en"
+    },
+    {
+      "row": 52,
+      "record_id": "cl-04-bn"
+    },
+    {
+      "row": 53,
+      "record_id": "cl-04-banglish"
+    },
+    {
+      "row": 54,
+      "record_id": "cl-05-en"
+    },
+    {
+      "row": 55,
+      "record_id": "cl-05-bn"
+    },
+    {
+      "row": 56,
+      "record_id": "cl-05-banglish"
+    },
+    {
+      "row": 57,
+      "record_id": "cf-01a"
+    },
+    {
+      "row": 58,
+      "record_id": "cf-01b"
+    },
+    {
+      "row": 59,
+      "record_id": "cf-02a"
+    },
+    {
+      "row": 60,
+      "record_id": "cf-02b"
+    },
+    {
+      "row": 61,
+      "record_id": "cf-03a"
+    },
+    {
+      "row": 62,
+      "record_id": "cf-03b"
+    },
+    {
+      "row": 63,
+      "record_id": "cf-04a"
+    },
+    {
+      "row": 64,
+      "record_id": "cf-04b"
+    },
+    {
+      "row": 65,
+      "record_id": "cl-12-bn"
+    },
+    {
+      "row": 66,
+      "record_id": "cl-12-banglish"
+    },
+    {
+      "row": 67,
+      "record_id": "cl-12-en"
+    },
+    {
+      "row": 68,
+      "record_id": "cl-13-bn"
+    },
+    {
+      "row": 69,
+      "record_id": "cl-13-banglish"
+    },
+    {
+      "row": 70,
+      "record_id": "cl-13-en"
+    },
+    {
+      "row": 71,
+      "record_id": "cl-14-bn"
+    },
+    {
+      "row": 72,
+      "record_id": "cl-14-banglish"
+    },
+    {
+      "row": 73,
+      "record_id": "cl-14-en"
+    },
+    {
+      "row": 74,
+      "record_id": "cl-15-bn"
+    },
+    {
+      "row": 75,
+      "record_id": "cl-15-banglish"
+    },
+    {
+      "row": 76,
+      "record_id": "cl-15-en"
+    },
+    {
+      "row": 77,
+      "record_id": "cl-16-bn"
+    },
+    {
+      "row": 78,
+      "record_id": "cl-16-banglish"
+    },
+    {
+      "row": 79,
+      "record_id": "cl-16-en"
+    },
+    {
+      "row": 80,
+      "record_id": "cl-17-bn"
+    },
+    {
+      "row": 81,
+      "record_id": "cl-17-banglish"
+    },
+    {
+      "row": 82,
+      "record_id": "cl-17-en"
+    },
+    {
+      "row": 83,
+      "record_id": "cf-11a"
+    },
+    {
+      "row": 84,
+      "record_id": "cf-11b"
+    },
+    {
+      "row": 85,
+      "record_id": "cf-12a"
+    },
+    {
+      "row": 86,
+      "record_id": "cf-12b"
+    },
+    {
+      "row": 87,
+      "record_id": "cf-13a"
+    },
+    {
+      "row": 88,
+      "record_id": "cf-13b"
+    },
+    {
+      "row": 89,
+      "record_id": "cf-14a"
+    },
+    {
+      "row": 90,
+      "record_id": "cf-14b"
+    },
+    {
+      "row": 91,
+      "record_id": "cf-15a"
+    },
+    {
+      "row": 92,
+      "record_id": "cf-15b"
+    },
+    {
+      "row": 93,
+      "record_id": "cf-16a"
+    },
+    {
+      "row": 94,
+      "record_id": "cf-16b"
+    },
+    {
+      "row": 95,
+      "record_id": "fd-031"
+    },
+    {
+      "row": 96,
+      "record_id": "fd-032"
+    },
+    {
+      "row": 97,
+      "record_id": "fd-033"
+    },
+    {
+      "row": 98,
+      "record_id": "fd-034"
+    },
+    {
+      "row": 99,
+      "record_id": "fd-035"
+    },
+    {
+      "row": 100,
+      "record_id": "fd-036"
+    },
+    {
+      "row": 101,
+      "record_id": "fd-037"
+    },
+    {
+      "row": 102,
+      "record_id": "fd-038"
+    },
+    {
+      "row": 103,
+      "record_id": "pe-013"
+    },
+    {
+      "row": 104,
+      "record_id": "fd-040"
+    },
+    {
+      "row": 105,
+      "record_id": "fd-041"
+    },
+    {
+      "row": 106,
+      "record_id": "fd-042"
+    },
+    {
+      "row": 107,
+      "record_id": "fd-043"
+    },
+    {
+      "row": 108,
+      "record_id": "fd-044"
+    },
+    {
+      "row": 109,
+      "record_id": "fd-045"
+    },
+    {
+      "row": 110,
+      "record_id": "fd-046"
+    },
+    {
+      "row": 111,
+      "record_id": "pe-014"
+    },
+    {
+      "row": 112,
+      "record_id": "fd-048"
+    },
+    {
+      "row": 113,
+      "record_id": "fd-049"
+    },
+    {
+      "row": 114,
+      "record_id": "fd-050"
+    },
+    {
+      "row": 115,
+      "record_id": "pe-015"
+    },
+    {
+      "row": 116,
+      "record_id": "fd-052"
+    },
+    {
+      "row": 117,
+      "record_id": "fd-053"
+    },
+    {
+      "row": 118,
+      "record_id": "fd-054"
+    },
+    {
+      "row": 119,
+      "record_id": "pe-016"
+    },
+    {
+      "row": 120,
+      "record_id": "fd-056"
+    },
+    {
+      "row": 121,
+      "record_id": "fd-057"
+    },
+    {
+      "row": 122,
+      "record_id": "fd-058"
+    },
+    {
+      "row": 123,
+      "record_id": "pe-017"
+    },
+    {
+      "row": 124,
+      "record_id": "fd-060"
+    },
+    {
+      "row": 125,
+      "record_id": "pe-018"
+    },
+    {
+      "row": 126,
+      "record_id": "fd-062"
+    },
+    {
+      "row": 127,
+      "record_id": "fd-063"
+    },
+    {
+      "row": 128,
+      "record_id": "fd-064"
+    },
+    {
+      "row": 129,
+      "record_id": "pe-019"
+    },
+    {
+      "row": 130,
+      "record_id": "pe-020"
+    },
+    {
+      "row": 131,
+      "record_id": "fd-067"
+    },
+    {
+      "row": 132,
+      "record_id": "fd-068"
+    },
+    {
+      "row": 133,
+      "record_id": "fd-069"
+    },
+    {
+      "row": 134,
+      "record_id": "fd-070"
+    },
+    {
+      "row": 135,
+      "record_id": "fd-071"
+    },
+    {
+      "row": 136,
+      "record_id": "fd-072"
+    }
+  ]
+}

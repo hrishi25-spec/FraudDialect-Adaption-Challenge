@@ -1,0 +1,20 @@
+{
+  "sha256": {
+    "data/adaption_upload.jsonl": "92b8f24db48a5aa6297495a273514b72dc6ae53f5833ba9f967c537efb389b1d",
+    "data/adaption_upload_row_mapping.json": "6243cec31f0b332dc7bc99d2e940cd0e098eea3d99154af48098e413382d3e0b",
+    "data/frauddialect_after_adaption.jsonl": "65cb23af75798a105108da7b07b77643328c24bd04081b5e4cb5ded44969f50f",
+    "data/frauddialect_before_adaption.jsonl": "1f00fefb03da1839b8aa1b06b8b1d7572af2b4f0f9dd3000d40a101f2a81cadf",
+    "evidence/adaption/grade.webp": "85dfb6680df50e047fb818e9bb9fad50c603d16aa5edce0633395f694efef42c",
+    "evidence/adaption/outside-help.webp": "f45d34b21275afe217a0d01b749c51d48d24bc2ba78143b93a15ec832a2e9f4f",
+    "evidence/adaption/percentile.webp": "4c829c6906132fb75bddc2c8fe84493ca93db3fc0d1d728b6c27a875f48bf823",
+    "evidence/adaption/quality.webp": "ddbad0b67cef1fb0cf32f20172d5bb9100e0ba9097219368074aed5bc640f579",
+    "evidence/adaption/requested-actions.webp": "b08fad22a69a7d2f7699d609fa6afc52d2f276e2ffa2d5839e9458ca5ce3ffba",
+    "evidence/adaption/safety-actions.webp": "327c860020d915ddcc31e939ea1a8dd01acf23ec6fb214426d2e8e078391f459",
+    "evidence/adaption/scam-tactics-language.webp": "aff84a8bd1c07050388913df2fd787567be1be2b35c6a2337d153cedcd49e3b2",
+    "evidence/adaption/scenario-diversity.webp": "aaf8af16caa49089af78b85328a503117315cca6050b46378c0f1b0d86a91e7e"
+  },
+  "raw_adaption_export_sha256": "6793af97d7a2f10f379afad291227ee9605b55f74d78ba97a607d5ddcfba2939",
+  "raw_export_included": false,
+  "benchmark_included": false,
+  "note": "Aligned after dataset inherits baseline metadata; response semantics not independently verified."
+}

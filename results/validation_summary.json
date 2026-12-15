@@ -1,0 +1,39 @@
+{
+  "validator_version": "2.1.0",
+  "before": {
+    "errors": 0,
+    "warnings": 31,
+    "by_code": {
+      "W001": 13,
+      "W003": 6,
+      "W004": 5,
+      "W005": 7
+    },
+    "exit_code": 0
+  },
+  "after": {
+    "errors": 0,
+    "warnings": 68,
+    "by_code": {
+      "W001": 13,
+      "W003": 12,
+      "W004": 5,
+      "W005": 12,
+      "W008": 2,
+      "W009": 5,
+      "W014": 5,
+      "W016": 9,
+      "W017": 3,
+      "W018": 2
+    },
+    "exit_code": 0
+  },
+  "release_tests": {
+    "discovered": 106,
+    "passed": 102,
+    "skipped": 4,
+    "failures": 0,
+    "skip_reason": "legacy datasets intentionally omitted"
+  },
+  "scope": "Training only. Warnings are heuristic signals, not confirmed failures; no exhaustive semantic safety audit."
+}
