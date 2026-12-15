@@ -256,7 +256,11 @@ The viewer is local and offline. It compares recorded dataset pairs; it does not
 
 [Read the actual response excerpts and commentary](demo/README.md).
 
-The narrated MP4 has been prepared separately but is not yet hosted here. The written walkthrough and interactive viewer are included in the repository.
+### Final narrated demonstration
+
+[**Watch or download the final demo (MP4)**](https://github.com/hrishi25-spec/FraudDialect-Adaption-Challenge/blob/main/demo/FraudDialect_Final_Demo.mp4) · [Direct video download](https://raw.githubusercontent.com/hrishi25-spec/FraudDialect-Adaption-Challenge/main/demo/FraudDialect_Final_Demo.mp4)
+
+The final team-supplied video is included alongside the written walkthrough and interactive viewer.
 
 ---
 
@@ -363,7 +367,7 @@ FraudDialect is for research and defensive assistance, not a substitute for fina
 | Demo | [Offline interactive viewer](demo/index.html) · [Multilingual walkthrough](demo/README.md) |
 | Reproducibility | [Scripts](scripts/) · [Tests](tests/) · [Release manifest](results/release_manifest.json) |
 | Trained model | Not applicable — matched few-shot evaluation, not training |
-| Narrated video | Prepared separately; upload pending |
+| Narrated video | [Final demonstration (MP4)](demo/FraudDialect_Final_Demo.mp4) |
 
 ## Documentation
 

@@ -48,3 +48,7 @@ The refined answer adds protection of sensitive information and hospital verific
 3. Inspect unchanged conversation context and side-by-side original/refined replies.
 4. Compare word counts and observed changes; check whether the guidance is calibrated to exposure.
 5. Refer to the measured platform results and warning counts. Do not treat demo examples as representative benchmark results.
+
+## Final narrated demonstration
+
+[Watch or download the final team-supplied MP4](FraudDialect_Final_Demo.mp4).
