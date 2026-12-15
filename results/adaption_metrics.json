@@ -1,6 +1,6 @@
 {
   "platform_quality": {
-    "before": 6.0,
+    "before": 6,
     "after": 7.6,
     "absolute_delta": 1.6,
     "relative_improvement_pct": 26.7,
@@ -24,6 +24,8 @@
     "perfect_records": 126
   },
   "heldout_model_evaluation": {
-    "status": "pending; no model performance claims in this release"
+    "status": "completed",
+    "report": "independent_evaluation.json",
+    "primary_delta_pp": 0
   }
 }

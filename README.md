@@ -45,6 +45,9 @@ The 197 distinct examples were independently reviewed by two human reviewers in 
 | [`results/adaption_metrics.json`](results/adaption_metrics.json) | Machine-readable results |
 | [`scripts/`](scripts/) | Reproducible alignment and pair verification |
 | [`evidence/adaption/`](evidence/adaption/) | Platform-generated charts |
+| [`docs/INDEPENDENT_EVALUATION.md`](docs/INDEPENDENT_EVALUATION.md) | Executed S30 matched evaluation and limitations |
+| [`demo/`](demo/) | Offline comparison viewer and walkthrough |
+| [`CITATION.cff`](CITATION.cff) | Research citation metadata |
 
 ## Reproduce the alignment checks
 
@@ -52,17 +55,35 @@ Python 3.11+ (standard library only):
 
 ```bash
 python3 scripts/verify_release.py
-python3 -m unittest discover -s tests
+python3 -m unittest discover -s tests -v
 ```
 
 The untouched raw Adaption export and frozen benchmark are held privately by the team. Authorized reviewers can reproduce alignment with `python3 scripts/align_export.py --raw /path/to/raw_export.jsonl --out /path/to/new_aligned.jsonl`. The script refuses to overwrite an existing file. The release retains the actual refined text without manual rewriting. Benchmark material must not be used for training or refinement.
 
-## Independent evaluation
+## Independent evaluation — completed
 
-A matched four-shot evaluation on 60 frozen examples is prepared, with identical model/settings, demonstration IDs and scoring across the two conditions. At the time of this release, model-level results are pending; no fine-tuning or measured accuracy improvement is claimed.
+GPT-OSS 20B via Groq; predeclared S30 group-complete held-out subset (10 per language), 60/60 successful inference requests. The same four-shot demonstrations, model, prompt wrapper and decoding settings were used; only the demonstration completions changed. No model training.
+
+| Metric | Before A | After B |
+|---|---:|---:|
+| **Protective action accuracy (primary)** | **8/30 (26.7%)** | **8/30 (26.7%)** |
+| Fraud verdict accuracy | 8/30 (26.7%) | 12/30 (40.0%) |
+| Exposure accuracy | 14/30 (46.7%) | 12/30 (40.0%) |
+| Output parsing success | 19/30 | 23/30 |
+| Unsafe-response proxy | 0/30 | 1/30 |
+
+Primary paired difference 0 pp (McNemar p=1.0; reported 95% CI −13.3 to +13.3 pp). Verdict accuracy improved descriptively (+13.3 pp; p=0.219, not significant). Exposure accuracy declined. Platform quality improvement did not translate into a primary model-accuracy improvement. Small sample, output-contract failures and heuristic scoring limit conclusions. [Full evaluation report](docs/INDEPENDENT_EVALUATION.md) · [JSON](results/independent_evaluation.json) · [CSV](results/independent_evaluation.csv).
+
+## Demonstration
+
+[Written multilingual walkthrough](demo/README.md) · [Interactive comparison viewer](demo/index.html). Download the repository ZIP, extract it and open `demo/index.html` in a browser. Load the two JSONL files from `data/` to explore all 137 matched records. No network calls, API credentials or inference are required. A narrated walkthrough has been prepared separately; it is not yet hosted in this repository.
 
 ## Responsible use
 
 Research and fraud-prevention assistance only; not a substitute for banks, law enforcement or professional advice. The data contains synthetic fraud scenarios and defensive refusal examples. It is not a production-certified detection system. See the dataset card for known limitations. No new license is asserted by this release; confirm rights and team approval before redistribution or reuse.
 
 **Independent release checks:** both training versions have zero validator errors; warnings increased from 31 to 68 after adaptation. The public-package test run discovered 106 tests: 102 passed, four skipped because legacy datasets are intentionally absent. These checks do not establish semantic safety. See the [validation summary](results/validation_summary.json).
+
+## Release integrity and disclosure
+
+This clean release supersedes the historical development tree for submission purposes. A historical 21-case benchmark was publicly visible in the development repository; the final 60-case benchmark is a distinct frozen set, but overlap with the historical public examples has not been independently ruled out. The public release omits the historical and final benchmark keys and private reviewer packets. See [release notes](docs/RELEASE_NOTES.md) and [security policy](SECURITY.md).

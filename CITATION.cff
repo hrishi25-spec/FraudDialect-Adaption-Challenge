@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this dataset release when referencing FraudDialect."
+title: "FraudDialect: Context-Aware Multilingual Fraud Intervention Through Adaptive Instruction-Tuning"
+type: dataset
+authors:
+  - name: "Team Bear Coders"
+repository-code: "https://github.com/hrishi25-spec/FraudDialect-Adaption-Challenge"
+date-released: 2026-12-15
+version: "1.0"
+abstract: "Paired original and Adaption-refined multilingual instruction dataset for research on proportionate financial fraud intervention in India."
+keywords:
+  - instruction dataset
+  - Bengali
+  - Banglish
+  - fraud prevention
+  - dataset refinement

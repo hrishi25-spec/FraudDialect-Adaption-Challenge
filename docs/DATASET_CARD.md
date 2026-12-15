@@ -40,3 +40,7 @@ Official source references and claim limits are documented in [guidance sources 
 
 
 **After-refinement checks:** structural validator: zero errors and 68 warnings, versus 31 before. Five Banglish rows received script-drift flags. Other flagged claims and protective actions require review; the after dataset is the measured raw refinement aligned to the baseline, not a subsequently corrected version.
+
+## Executed downstream evaluation
+
+The S30 matched few-shot experiment has been completed: unchanged protective-action accuracy (26.7% in both conditions), descriptive verdict-accuracy gain (+13.3 pp, not significant), exposure regression (−6.7 pp), and more parsed responses after refinement. No fine-tuning or semantic human/judge scoring was performed. See [independent evaluation](INDEPENDENT_EVALUATION.md). Historical public benchmark exposure is documented in the methodology; contamination overlap has not been independently resolved.

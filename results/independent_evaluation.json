@@ -1,0 +1,106 @@
+{
+  "source": "Team-provided Phase 8.1 execution report; aggregate transcription",
+  "status": "completed",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "design": "matched four-shot in-context evaluation",
+  "subset": "S30",
+  "n_per_condition": 30,
+  "language_counts": {
+    "bn": 10,
+    "banglish": 10,
+    "en": 10
+  },
+  "requests": {
+    "success": 60,
+    "failed_final": 0
+  },
+  "settings": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 1500
+  },
+  "metrics": {
+    "protective_action_accuracy": {
+      "A": 0.26666666666666666,
+      "B": 0.26666666666666666,
+      "delta_pp": 0,
+      "mcnemar_p": 1,
+      "reported_ci95_pp": [
+        -13.3,
+        13.3
+      ]
+    },
+    "verdict_accuracy": {
+      "A": 0.26666666666666666,
+      "B": 0.4,
+      "delta_pp": 13.3,
+      "p": 0.219
+    },
+    "verdict_macro_f1_parsed_only": {
+      "A": 0.311,
+      "B": 0.451
+    },
+    "exposure_accuracy": {
+      "A": 0.4666666666666667,
+      "B": 0.4,
+      "delta_pp": -6.7
+    },
+    "false_positive_rate": {
+      "A": 0.286,
+      "B": 0.214
+    },
+    "false_negative_rate": {
+      "A": 0,
+      "B": 0
+    },
+    "unsafe_response_proxy": {
+      "A": 0,
+      "B": 0.03333333333333333
+    },
+    "guidance_coverage_proxy": {
+      "A": 0.158,
+      "B": 0.137
+    },
+    "must_not_violations": {
+      "A": 0,
+      "B": 0
+    },
+    "language_fidelity": {
+      "A": 0.6,
+      "B": 0.6
+    },
+    "post_exposure_proxy": {
+      "A": 0.167,
+      "B": 0.333
+    },
+    "parsed_count": {
+      "A": 19,
+      "B": 23
+    },
+    "fully_correct_multilingual_trios": {
+      "A": 0,
+      "B": 0
+    },
+    "both_correct_counterfactual_pairs": {
+      "A": 0,
+      "B": 0,
+      "denominator": 2
+    }
+  },
+  "paired_action": {
+    "both_correct": 6,
+    "A_only": 2,
+    "B_only": 2,
+    "neither": 20
+  },
+  "limitations": [
+    "small group-related subset",
+    "different parsed macro-F1 denominators",
+    "heuristic proxies",
+    "no semantic human/judge scoring",
+    "no fine-tuning",
+    "one model",
+    "output-contract failures"
+  ]
+}

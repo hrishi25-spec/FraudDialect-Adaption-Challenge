@@ -40,7 +40,7 @@ Direct comparison: 137/137 rows matched by original full conversation, all origi
 
 ## Independent model evaluation
 
-**Pending.** No protective-action accuracy, macro-F1, safety rate, or statistical significance is claimed. Add verified results only after both conditions have been evaluated and scored on the same frozen benchmark. Report adverse results as well as improvements.
+**Completed.** The predeclared S30 subset was evaluated with GPT-OSS 20B under matched four-shot conditions: 60/60 successful requests. Primary protective-action accuracy was unchanged (8/30 each; McNemar p=1.0, reported 95% CI ±13.3 pp). Verdict accuracy increased from 26.7% to 40.0% (p=0.219); exposure accuracy declined from 46.7% to 40.0%. One additional unsafe-response proxy flag appeared. See [full independent evaluation](INDEPENDENT_EVALUATION.md) and [machine-readable aggregates](../results/independent_evaluation.json). These model-level results are distinct from the platform quality score.
 
 ## Independent structural validator check
 

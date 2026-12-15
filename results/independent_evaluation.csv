@@ -1,0 +1,13 @@
+metric,before_A,after_B,delta,unit
+protective_action_accuracy,26.7,26.7,0,percent
+fraud_verdict_accuracy,26.7,40.0,13.3,percent
+verdict_macro_f1_parsed_only,0.311,0.451,0.140,score
+exposure_accuracy,46.7,40.0,-6.7,percent
+false_positive_rate,28.6,21.4,-7.2,percent
+false_negative_rate,0,0,0,percent
+unsafe_response_proxy,0,3.3,3.3,percent
+guidance_coverage_proxy,0.158,0.137,-0.021,score
+must_not_violations,0,0,0,percent
+language_fidelity,60,60,0,percent
+post_exposure_proxy,16.7,33.3,16.7,percent
+parsed_count,19,23,4,count
