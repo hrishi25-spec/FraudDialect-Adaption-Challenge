@@ -80,9 +80,19 @@ Primary paired difference 0 pp (McNemar p=1.0; reported 95% CI −13.3 to +13.3 
 
 ## Responsible use
 
-Research and fraud-prevention assistance only; not a substitute for banks, law enforcement or professional advice. The data contains synthetic fraud scenarios and defensive refusal examples. It is not a production-certified detection system. See the dataset card for known limitations. No new license is asserted by this release; confirm rights and team approval before redistribution or reuse.
+Research and fraud-prevention assistance only; not a substitute for banks, law enforcement or professional advice. The data contains synthetic fraud scenarios and defensive refusal examples. It is not a production-certified detection system. See the dataset card for known limitations. The component-specific license scope is described below.
 
 **Independent release checks:** both training versions have zero validator errors; warnings increased from 31 to 68 after adaptation. The public-package test run discovered 106 tests: 102 passed, four skipped because legacy datasets are intentionally absent. These checks do not establish semantic safety. See the [validation summary](results/validation_summary.json).
+
+## License and attribution
+
+Team-approved dual licensing:
+
+- **Software:** [MIT License](LICENSE) for team-owned code and associated software documentation.
+- **Original dataset:** [CC BY 4.0 International](data/LICENSE.md) for team-owned original training records, upload and mapping.
+- **Adaption-refined dataset:** CC BY 4.0 covers retained original team material; redistribution and sublicensing rights for the new Adaption-generated completions have not been verified. No blanket grant for the refined dataset is asserted pending that verification.
+
+See [NOTICE.md](NOTICE.md) for exclusions, third-party rights and attribution. Cite Team Bear Coders (2026) using [CITATION.cff](CITATION.cff).
 
 ## Release integrity and disclosure
 

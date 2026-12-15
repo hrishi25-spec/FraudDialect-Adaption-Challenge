@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this dataset release when referencing FraudDialect."
+message: "Please cite this dataset release when referencing FraudDialect. Component-specific licenses are described in NOTICE.md and data/LICENSE.md."
 title: "FraudDialect: Context-Aware Multilingual Fraud Intervention Through Adaptive Instruction-Tuning"
 type: dataset
 authors:
@@ -7,7 +7,7 @@ authors:
 repository-code: "https://github.com/hrishi25-spec/FraudDialect-Adaption-Challenge"
 date-released: 2026-12-15
 version: "1.0"
-abstract: "Paired original and Adaption-refined multilingual instruction dataset for research on proportionate financial fraud intervention in India."
+abstract: "Paired original and Adaption-refined multilingual instruction dataset for research on proportionate financial fraud intervention in India. Original team-held dataset rights: CC BY 4.0; software: MIT; newly generated Adaption completion redistribution rights remain unverified."
 keywords:
   - instruction dataset
   - Bengali
